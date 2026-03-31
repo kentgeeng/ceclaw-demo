@@ -12,3 +12,4 @@ def login(username, password):
     query = "SELECT * FROM users WHERE username='" + username + "' AND password='" + password + "'"
     cursor.execute(query)
     return cursor.fetchone()
+# TODO: fix SQL injection
